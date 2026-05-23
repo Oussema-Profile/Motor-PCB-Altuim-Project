@@ -1,0 +1,22 @@
+# Altium cache and generated files
+__Previews/
+History/
+Project Logs for *
+*.bak
+*.log
+*.tmp
+*.ddb
+*.dat
+*.exe
+*.OutJob
+*.zip
+*.PDF
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python/env (if scripts exist)
+venv/
+__pycache__/
